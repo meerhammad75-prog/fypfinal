@@ -1,0 +1,2 @@
+C:/Users/PMLS/Downloads/updated-fyp-recovered-project/android/app/.cxx/RelWithDebInfo/2v48492m/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/PMLS/Downloads/updated-fyp-recovered-project/android/app/.cxx/RelWithDebInfo/2v48492m/x86_64/CMakeFiles/rebuild_cache.dir
