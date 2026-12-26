@@ -1,16 +1,30 @@
-# news_app
+# Voltify — Smart Energy Management System
 
-A new Flutter project.
+An IoT-based smart energy management system built as my final-year project
+for BS Computer Software Engineering at NUML.
 
-## Getting Started
+Voltify pairs an ESP32 energy monitor with a Flutter mobile app, so energy
+use can be tracked in real time from a phone instead of read off a meter.
 
-This project is a starting point for a Flutter application.
+## What it does
+- ESP32 hardware senses energy consumption (`ESP32_Energy_Monitor_Fixed.ino`)
+- Readings stream to Firebase and appear on real-time dashboards in the app
+- Firebase Authentication for user accounts
+- Built with Bloc state management for a clean, testable app structure
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
+- **Mobile:** Flutter, Dart, Bloc
+- **Backend:** Firebase (Firestore, Realtime Database, Authentication)
+- **Hardware:** ESP32
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Running the app
+```bash
+flutter pub get
+flutter run
+```
+You will need your own Firebase project and `google-services.json` /
+`GoogleService-Info.plist` to run it against live data.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Hammad Mir — Flutter Developer, Rawalpindi, Pakistan
+LinkedIn: https://www.linkedin.com/in/hammad-mir-6998b4394/
